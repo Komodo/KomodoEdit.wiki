@@ -1,1 +1,1 @@
-* [[Spec #300 — New Komodo API]]
+* [[300 New Komodo API]]
