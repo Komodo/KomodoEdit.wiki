@@ -16,6 +16,9 @@ We're interested in the following metrics:
  * Language
  * Approximate Size
  * Location (local, remote)
+* Preferences
+ * Skin, Iconset info
+ * Misc Boolean Prefs
 
 # Properties
 
