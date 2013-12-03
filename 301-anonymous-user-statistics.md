@@ -16,9 +16,21 @@ We're interested in the following metrics:
  * Language
  * Approximate Size
  * Location (local, remote)
+ * # of files open
+* Project Information
+ * number of projects opened/used
+ * number of files in a project (maybe)
+ * number of folders in a project (maybe)
 * Preferences
  * Skin, Iconset info
  * Misc Boolean Prefs
+ * layout for side panes
+ * codeintel preferences, API catalogs used
+ * colour scheme used
+ * keybinding scheme used (vi/emacs enabled)
+ * added file associations (are we missing any common ones)
+ * SCC config
+ * Syntax Checking
 
 # Properties
 
