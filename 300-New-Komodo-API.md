@@ -10,3 +10,41 @@ Examples (conceptual):
 
  * [Concept Implementation](http://bugs.activestate.com/show_bug.cgi?id=101685#c1)
  * [Pseudo-code of how the API "could" be used](https://gist.github.com/Naatan/7375126)
+
+**Planned API's**
+
+ * menu, toolbar
+   * add(label, fn, icon)
+
+ * keybindings (bug 95463)
+   * add(sequence, fn|command)
+   * remove(sequence)
+
+ * editor (more in bug 96416)
+   * text
+   * position
+   * anchor
+   * linenumber
+   * nextStyle(pos) -> returns pos, stylename where style next changes
+
+ * runcommands
+   * run(cmd) > returns output retval/stdout/stderr values
+
+ * run output
+   * Syntax Highlight
+   * replaceText
+   * append
+
+**JetPack API's to Reuse if possible**
+
+ * clipboard
+   * get()
+   * put()
+ * events
+   * on(name)
+   * off(name)
+ * io/file
+   * open(path, mode) > returns a stream object
+ * io/stream
+   * read()
+   * write(data)
