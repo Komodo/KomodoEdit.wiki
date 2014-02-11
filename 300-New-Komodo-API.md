@@ -35,6 +35,10 @@ Examples (conceptual):
    * replaceText
    * append
 
+ * Commands
+   * Register Commands
+   * Get Commands
+
 **JetPack API's to Reuse if possible**
 
  * clipboard
