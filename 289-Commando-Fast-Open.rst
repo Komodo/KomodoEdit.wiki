@@ -1,3 +1,6 @@
+.. contents:: Table of Contents
+.. section-numbering::
+
 Commando
 ========
 
@@ -11,9 +14,6 @@ Other use cases include:
 - Package Management
 - Contextual File Actions (rename, move, copy, etc)
 - Toolbox navigation
-
-.. contents:: Table of Contents
-.. section-numbering::
 
 Terminology
 ===========
