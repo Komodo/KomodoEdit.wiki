@@ -12,7 +12,8 @@ Other use cases include:
 - Contextual File Actions (rename, move, copy, etc)
 - Toolbox navigation
 
-.. contents:: :local:
+.. contents:: Table of Contents
+.. section-numbering::
 
 Terminology
 ===========
