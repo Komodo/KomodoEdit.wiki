@@ -1,1 +1,1 @@
-[[Data DOM Events|Komodo 9 Changes - Data DOM Events]]
+[[Data DOM Events|Komodo 9 Changes Data DOM Events]]
