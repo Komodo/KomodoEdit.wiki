@@ -39,6 +39,8 @@ window.addEventListener("myevent", event_handler);
 
 This is the list of Komodo events that have been changed to use CustomEvent:
 
+* bookmark_added
+* bookmark_deleted
 * ko-widget-showing
 * ko-widget-hidden
 * ko-widget-insert
