@@ -39,6 +39,13 @@ window.addEventListener("myevent", event_handler);
 
 This is the list of Komodo events that have been changed to use CustomEvent:
 
+* file_saved
+* current_view_linecol_changed
+* current_view_scroll_changed
+* scintilla-add-char
+* codeintel_autocomplete_showing
+* codeintel_autocomplete_selected
+* codeintel_userlist_selected
 * bookmark_added
 * bookmark_deleted
 * ko-widget-showing
@@ -48,3 +55,4 @@ This is the list of Komodo events that have been changed to use CustomEvent:
 * ko-widget-move-completed
 * ko-widget-remove
 * ko-widget-remove-completed
+* loadDialog
