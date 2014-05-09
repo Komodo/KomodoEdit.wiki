@@ -1,5 +1,10 @@
+```
 git clone ...
 git submodule update --init --recursive
+```
+
+To update from current repository state:
+```git submodule update --remote```
 
 
 
