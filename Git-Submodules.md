@@ -1,18 +1,8 @@
+You will also probably want to use the --init option which will make it initialize any uninitialized submodules. Note that if you use the --init option, any already-initialized submodules will not be updated. You will also have to run the command without --init afterwards.
+
 ```
 git clone ...
-git submodule update --init --recursive
+git submodule update --init
+# Then to update to current remote repository state:
+git submodule update --remote
 ```
-
-To update from current repository state:
-```git submodule update --remote```
-
-
-
-
-```git submodule update --recursive```
-
-You will also probably want to use the --init option to which will make it initialize any uninitialized submodules:
-
-```git submodule update --init --recursive```
-
-Note that if you use the --init option, the already-initialized submodules will not be updated. You will also have to run the command without --init afterwards.
