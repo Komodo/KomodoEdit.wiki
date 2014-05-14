@@ -76,9 +76,21 @@ Komodo Events
 
   Current view's programming language has been changed. Sent to the window.
 
-* **editor-text-modified**
+* **editor_text_modified**
 
-  Sent when the editor text has been changed. Sent to the window. The event.data contains these attributes: 'view', 'position', 'modificationType' (insertion or deletion), 'text', 'bytelength', 'linesAdded', 'line': line, 'foldLevelNow' and 'foldLevelPrev'.
+  Sent when the editor text has been changed. Sent to the window. The event.data contains these attributes: 'view', 'position', 'modificationType' (insertion or deletion), 'text', 'bytelength', 'linesAdded', 'line', 'foldLevelNow' and 'foldLevelPrev'.
+
+* **editor_margin_clicked**
+
+  Sent when one of the editor margins is clicked on. Dispatched to the view. The event.data contains these attributes: 'view', 'margin' (number 0-4), 'position', 'line', and 'modifiers'.
+
+* **editor_dwell_start**
+
+  Sent when the mouse hovers over the particular editor position. Dispatched to the view. The event.data contains these attributes: 'view', 'position', 'x', and 'y'.
+
+* **editor_dwell_end**
+
+  Sent when the mouse ends it's hovering over a particular editor position. Dispatched to the view. The event.data contains these attributes: 'view', 'position', 'x', and 'y'.
 
 * **scintilla-add-char**
 
