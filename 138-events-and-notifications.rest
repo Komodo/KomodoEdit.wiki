@@ -108,6 +108,10 @@ Komodo Events
 
   Sent when a project is saved. Sent to the window.
 
+* **codeintel_status_changed**
+
+  Sent when the codeintel system is activated (started) or deactivated (stopped). You can use ```ko.codeintel.isActive``` to check the current status.
+
 * **codeintel_autocomplete_showing**
 
   Sent when the codeintel completions dialog is first shown. Sent to the view. DataEvent, containing 'trg' codeintel trigger.
