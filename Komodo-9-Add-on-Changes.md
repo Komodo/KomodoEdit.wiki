@@ -1,5 +1,6 @@
 Some existing Komodo 8 add-ons will need to be updated in order to work in Komodo 9. These type of add-ons that will require changes in order to function correctly in Komodo 9.
 
+* UDL lexers
 
 ## UDL lexers
 
