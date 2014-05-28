@@ -1,6 +1,9 @@
 Some existing Komodo 8 add-ons will need to be updated in order to work in Komodo 9. These type of add-ons that will require changes in order to function correctly in Komodo 9.
 
-* [UDL lexers](#UDL-lexers)
+* [UDL lexers](#udl-lexers)
+* [Code Intelligence API catalogs](#code-intelligence-api-catalogs)
+* [XML API catalogs](#xml-api-catalogs)
+* [Unit Test harnesses](#unit-test-harnesses)
 
 ## UDL lexers
 
@@ -47,7 +50,7 @@ category  xmlcatalogs  mxml@ActiveState.com  1
 ```
 
 
-## Unit Test add-ons
+## Unit Test harnesses
 
 Unit test harnesses now require an explicit xpcom category in the chrome.manifest file to register themselves. Format of the xpcom category entry is:
 ```
