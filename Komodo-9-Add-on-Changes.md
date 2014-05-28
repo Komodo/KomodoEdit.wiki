@@ -1,6 +1,21 @@
 Some existing Komodo 8 add-ons will need to be updated in order to work in Komodo 9. These type of add-ons that will require changes in order to function correctly in Komodo 9.
 
 
+## UDL lexers
+
+Extensions that use a UDL lexer (i.e. the extension contains an *lexers* directory), you'll need to use an explicit xpcom category in the chrome.manifest file to register the lexer(s). If your using the Komodo *koext* sdk tool - then this will be done for you automatically. The format of the xpcom category entry is:
+```
+category  lexers  extension_id  1
+```
+
+Where **extension_id** is the add-on id name (from the install.rdf file) and **1** is just an unused category parameter.
+
+Here is an example:
+```
+category  lexers  mxml@ActiveState.com  1
+```
+
+
 ## Code Intelligence API catalogs
 
 Extensions that have codeintel api catalogs (i.e. the extension contains an *apicatalogs* directory), you'll need to use an explicit xpcom category in the chrome.manifest file to register the catalog(s). If your using the Komodo *koext* sdk tool - then this will be done for you automatically. The format of the xpcom category entry is:
