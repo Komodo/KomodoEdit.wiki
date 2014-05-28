@@ -3,9 +3,13 @@ Some existing Komodo 8 add-ons will need to be updated in order to work in Komod
 1. Unit Test add-ons
 
 Unit test harnesses now require an explicit xpcom category in the chrome.manifest file to register themselves. Format of the xpcom category entry is:
-  ```category  unittest-harness  relpath  extension_id```
+```
+category  unittest-harness  relpath  extension_id
+```
 
 Where **extension_id** is the add-on id name (from the install.rdf file) and **relpath** is the relative path of the Python file under the add-on base directory.
 
 Here is an example:
-  ```category  unittest-harness  harness/nose/as_node_harness.py  nosesleuthharness@ActiveState.com```
+```
+category  unittest-harness  harness/nose/as_node_harness.py  nosesleuthharness@ActiveState.com
+```
