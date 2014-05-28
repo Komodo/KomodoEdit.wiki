@@ -1,5 +1,36 @@
 Some existing Komodo 8 add-ons will need to be updated in order to work in Komodo 9. These type of add-ons that will require changes in order to function correctly in Komodo 9.
 
+
+## Code Intelligence API catalogs
+
+Extensions that have codeintel api catalogs (i.e. the extension contains an *apicatalogs* directory), you'll need to use an explicit xpcom category in the chrome.manifest file to register the catalog(s). Format of the xpcom category entry is:
+```
+category  apicatalogs  extension_id  1
+```
+
+Where **extension_id** is the add-on id name (from the install.rdf file) and **1** is just an unused category parameter.
+
+Here is an example:
+```
+category  apicatalogs  golang@ActiveState.com  1
+```
+
+
+## XML API catalogs
+
+Extensions that have xml api catalog (i.e. the extension contains an *xmlcatalogs* directory), you'll need to use an explicit xpcom category in the chrome.manifest file to register the catalog(s). Format of the xpcom category entry is:
+```
+category  xmlcatalogs  extension_id  1
+```
+
+Where **extension_id** is the add-on id name (from the install.rdf file) and **1** is just an unused category parameter.
+
+Here is an example:
+```
+category  xmlcatalogs  mxml@ActiveState.com  1
+```
+
+
 ## Unit Test add-ons
 
 Unit test harnesses now require an explicit xpcom category in the chrome.manifest file to register themselves. Format of the xpcom category entry is:
