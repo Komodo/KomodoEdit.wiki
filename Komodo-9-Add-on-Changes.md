@@ -16,7 +16,7 @@ Where **extension_id** is the add-on id name (from the install.rdf file) and **1
 
 Here is an example:
 ```
-category  udl-lexers  mxml@ActiveState.com  1
+category  udl-lexers  django_language@ActiveState.com  1
 ```
 
 
@@ -46,7 +46,7 @@ Where **extension_id** is the add-on id name (from the install.rdf file) and **1
 
 Here is an example:
 ```
-category  xmlcatalogs  mxml@ActiveState.com  1
+category  xmlcatalogs  mxml_language@ActiveState.com  1
 ```
 
 
