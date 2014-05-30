@@ -1,6 +1,7 @@
 Some existing Komodo 8 add-ons will need to be updated in order to work in Komodo 9. These type of add-ons that will require changes in order to function correctly in Komodo 9.
 
 * [UDL lexers](#udl-lexers)
+* [Toolboxes](#toolboxes)
 * [Code Intelligence API catalogs](#code-intelligence-api-catalogs)
 * [XML API catalogs](#xml-api-catalogs)
 * [Unit Test harnesses](#unit-test-harnesses)
@@ -17,6 +18,21 @@ Where **extension_id** is the add-on id name (from the install.rdf file) and **1
 Here is an example:
 ```
 category  udl-lexers  django_language@ActiveState.com  1
+```
+
+
+## Toolboxes
+
+Extensions that provide a toolbox (i.e. extension contains a *tools* directory), you'll need to use an explicit xpcom category in the chrome.manifest file to register the toolbox. If your using the Komodo *koext* sdk tool - then this will be done for you automatically. The format of the xpcom category entry is:
+```
+category  toolbox  extension_id  1
+```
+
+Where **extension_id** is the add-on id name (from the install.rdf file) and **1** is just an unused category parameter.
+
+Here is an example:
+```
+category  toolbox  rails_language@ActiveState.com  1
 ```
 
 
