@@ -24,6 +24,10 @@ Komodo Events
 
   Sent after Komodo startup UI initialization is complete. Sent to the window.
 
+* **komodo-delayed-startup**
+
+  Sent a few seconds after *komodo-ui-started*. Sent to the window.
+
 * **workspace-restored**
 
   Sent after workspace has been fully restored. Sent to the window.
@@ -162,6 +166,14 @@ globally, rather than through a specific window (like DOM events).
 
 Komodo nsIObserver notifications
 ================================
+
+* **komodo-ui-started**
+
+  Sent after Komodo startup UI initialization is complete.
+
+* **komodo-delayed-startup**
+
+  Sent a few seconds after *komodo-ui-started*.
 
 * **application-activated**
 
