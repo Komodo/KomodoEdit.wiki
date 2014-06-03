@@ -24,7 +24,7 @@ Komodo Events
 
   Sent after Komodo startup UI initialization is complete. Sent to the window.
 
-* **komodo-delayed-startup**
+* **komodo-post-startup**
 
   Sent a few seconds after *komodo-ui-started*. Sent to the window.
 
@@ -171,7 +171,7 @@ Komodo nsIObserver notifications
 
   Sent after Komodo startup UI initialization is complete.
 
-* **komodo-delayed-startup**
+* **komodo-post-startup**
 
   Sent a few seconds after *komodo-ui-started*.
 
