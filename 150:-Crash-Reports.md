@@ -1,4 +1,4 @@
-You'll need to configure/build the mozilla section with the additional ""--with-crashreportsymbols" argument:
+You'll need to configure/build the mozilla section with the additional ```--with-crashreportsymbols``` argument:
 ```
 python build.py configure -k 9.9 --moz-src=3500 --with-crashreportsymbols
 python build.py all
