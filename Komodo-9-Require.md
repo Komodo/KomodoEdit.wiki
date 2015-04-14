@@ -4,6 +4,13 @@ Example:
 ```javascript
 var logging = require("ko/logging");
 ```
+You can find available modules here: https://github.com/Komodo/KomodoEdit/tree/master/src/chrome/komodo/content/sdk
+
+For example you can get the language of the current file:
+```javascript
+var language = require("ko/editor").getLanguage();
+```
+Function `getLanguage()` defined in `editor.js`: https://github.com/Komodo/KomodoEdit/blob/master/src/chrome/komodo/content/sdk/editor.js#L604
 
 ### Add-ons
 
