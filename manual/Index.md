@@ -1,3 +1,0 @@
-Manual index page
-
-Test
