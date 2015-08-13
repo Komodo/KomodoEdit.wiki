@@ -1,0 +1,5 @@
+* [[Events and Notifications|sdk/specs/Events and Notifications]]
+* [[Commando Fast Open|sdk/specs/Commando Fast Open]]
+* [[Code Intelligence out-of-process protocol|sdk/specs/CodeIntel OOP Protocol]]
+* [[New Komodo API|sdk/specs/New Komodo API]]
+* [[Anonymous User Statistics|sdk/specs/Anonymous User Statistics]]

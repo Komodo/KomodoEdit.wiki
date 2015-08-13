@@ -1,0 +1,5 @@
+* [[Require modules|sdk/changes/Require]]
+* [[Data DOM Events|sdk/changes/Data DOM Events]]
+* [[Add-on Changes|sdk/changes/Add-on Changes]]
+* [[Misc Changes|sdk/changes/Misc Changes]]
+* [[Crash Reports|sdk/changes/Misc Changes]]
